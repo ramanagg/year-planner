@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Planner 2027</title>
+  <link rel="stylesheet" href="assets/planner.css">
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Planner 2027</h1><span class="mute">29 December 2026 to 31 December 2027</span>
+      </div>
+      <div>
+        <button id="export">Save backup</button>
+        <button id="import">Restore backup</button>
+        <button id="print">Print</button>
+        <input type="file" id="file" accept=".json,application/json" hidden>
+      </div>
+    </header>
+    <p id="warn" hidden>This browser is not saving data. Use "Save backup" before closing the page.</p>
+    <nav id="nav"></nav>
+    <main id="main"></main>
+    <footer class="mute">
+      <p>Your entries are stored in this browser on this device. Save a backup now and then, and use it to move your
+        planner to another device.</p>
+    </footer>
+  </div>
+  <dialog id="dlg"></dialog>
+  <script src="assets/planner.js"></script>
+</body>
+
+</html>
