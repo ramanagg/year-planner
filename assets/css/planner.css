@@ -38,11 +38,12 @@
 	backdrop-filter: blur(4px);
 }
 
-.planner-header h1 {
+.planner-header h1,
+.bar h2,
+.month .dow {
 	margin: 0;
-	color: #2f3b34; /* deep botanical slate—matches the eucalyptus tones */
+	color: #2f3b34 !important; /* deep botanical slate—matches the eucalyptus tones */
 }
-
 .planner-header .mute {
 	color: #6f685a; /* muted warm taupe/gold for the date range */
 }
